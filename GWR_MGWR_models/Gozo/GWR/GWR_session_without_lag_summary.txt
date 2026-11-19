@@ -1,0 +1,92 @@
+================================================================================
+MGWR Version: 2.2.1
+Released on: 03/20/2020
+Source code is available at: https://github.com/pysal/mgwr
+Development Team: Ziqi Li, Taylor Oshan, Stewart Fotheringham, Wei Kang, 
+Levi Wolf, Hanchen Yu, Mehak Sachdeva, and Sarah Bardin
+Spatial Analysis Research Center (SPARC)
+Arizona State University, Tempe, USA
+================================================================================
+Model type:                                                             Gaussian
+Number of observations:                                                     1746
+Number of covariates:                                                         15
+Dependent variable:                                                    log_price
+Variable standardization:                                                     On
+Total runtime:                                                           0:00:03
+
+Global Regression Results
+--------------------------------------------------------------------------------
+Residual sum of squares:                                                1443.020
+Log-likelihood:                                                        -2311.082
+AIC:                                                                    4652.165
+AICc:                                                                   4654.479
+R2:                                                                        0.174
+Adj. R2:                                                                   0.167
+
+Variable                                   Est.         SE  t(Est/SE)    p-value
+------------------------------------ ---------- ---------- ---------- ----------
+Intercept                                -0.000      0.022     -0.000      1.000
+host_experience_years                     0.011      0.023      0.472      0.637
+host_is_superhost                        -0.008      0.025     -0.315      0.753
+host_total_listings_count                 0.049      0.022      2.213      0.027
+minimum_nights                            0.113      0.023      4.951      0.000
+maximum_nights                            0.094      0.023      4.111      0.000
+availability_30                          -0.054      0.023     -2.378      0.017
+number_of_reviews_ltm                    -0.195      0.025     -7.929      0.000
+review_scores_rating                      0.073      0.023      3.239      0.001
+instant_bookable                          0.061      0.023      2.711      0.007
+distance_to_nearest_hospital_km          -0.062      0.032     -1.947      0.051
+max_distance_to_5_nearest_restaurants_km      0.199      0.033      6.069      0.000
+bus_stops_within_500m                    -0.088      0.032     -2.770      0.006
+distance_to_airport_km                   -0.006      0.026     -0.228      0.820
+distance_to_nearest_beach_km              0.125      0.032      3.968      0.000
+
+Geographically Weighted Regression (GWR) Results
+--------------------------------------------------------------------------------
+Coordinates type:                                                      Spherical
+Spatial kernel:                                                Adaptive bisquare
+Criterion for optimal bandwidth:                                            AICc
+Bandwidth used:                                                          240.000
+
+Diagnostic Information
+--------------------------------------------------------------------------------
+Residual sum of squares:                                                 974.693
+Effective number of parameters (trace(S)):                               208.279
+Degree of freedom (n - trace(S)):                                       1537.721
+Sigma estimate:                                                            0.796
+Log-likelihood:                                                        -1968.542
+Degree of Dependency (DoD):                                                0.646
+AIC:                                                                    4355.643
+AICc:                                                                   4412.954
+BIC:                                                                    5499.370
+R2:                                                                        0.442
+Adj. R2:                                                                   0.366
+Adj. alpha (95%):                                                          0.004
+Adj. critical t value (95%):                                               2.915
+
+Summary Statistics For GWR Parameter Estimates
+--------------------------------------------------------------------------------
+Variable                        Mean        STD        Min     Median        Max
+--------------------      ---------- ---------- ---------- ---------- ----------
+Intercept                     -0.307      3.050    -12.999      0.099      9.925
+host_experience_years          0.009      0.113     -0.278      0.006      0.401
+host_is_superhost             -0.016      0.104     -0.258     -0.022      0.315
+host_total_listings_count      0.591      0.966     -4.658      0.278      3.617
+minimum_nights                 0.149      0.196     -0.148      0.172      0.502
+maximum_nights                 0.052      0.099     -0.239      0.069      0.273
+availability_30               -0.031      0.099     -0.386     -0.002      0.228
+number_of_reviews_ltm         -0.218      0.137     -0.628     -0.186      0.042
+review_scores_rating           0.084      0.104     -0.195      0.088      0.329
+instant_bookable               0.072      0.106     -0.171      0.098      0.356
+distance_to_nearest_hospital_km      0.273      1.612     -3.598      0.311      4.760
+max_distance_to_5_nearest_restaurants_km      0.367      0.486     -1.436      0.403      1.510
+bus_stops_within_500m         -0.068      0.317     -0.924     -0.028      0.758
+distance_to_airport_km         0.687      2.944     -6.524      0.966     11.925
+distance_to_nearest_beach_km     -0.129      1.253     -4.597      0.013      2.639
+================================================================================
+Acknowledgement:
+We acknowledge the support of the National Science Foundation under Award 1758786 
+from the Geography and Spatial Sciences Program to A. S. Fotheringham which 
+enabled this software to be written and made freely available.
+================================================================================
+
