@@ -1,0 +1,114 @@
+================================================================================
+MGWR Version: 2.2.1
+Released on: 03/20/2020
+Source code is available at: https://github.com/pysal/mgwr
+Development Team: Ziqi Li, Taylor Oshan, Stewart Fotheringham, Wei Kang, 
+Levi Wolf, Hanchen Yu, Mehak Sachdeva, and Sarah Bardin
+Spatial Analysis Research Center (SPARC)
+Arizona State University, Tempe, USA
+================================================================================
+Model type:                                                             Gaussian
+Number of observations:                                                     1647
+Number of covariates:                                                         16
+Dependent variable:                                                    log_price
+Variable standardization:                                                     On
+Total runtime:                                                           1:10:15
+
+Global Regression Results
+--------------------------------------------------------------------------------
+Residual sum of squares:                                                1213.805
+Log-likelihood:                                                        -2085.664
+AIC:                                                                    4203.327
+AICc:                                                                   4205.703
+R2:                                                                        0.263
+Adj. R2:                                                                   0.256
+
+Variable                                   Est.         SE  t(Est/SE)    p-value
+------------------------------------ ---------- ---------- ---------- ----------
+Intercept                                -0.000      0.021     -0.000      1.000
+host_experience_years                     0.025      0.023      1.092      0.275
+host_is_superhost                         0.080      0.024      3.331      0.001
+host_total_listings_count                 0.095      0.023      4.070      0.000
+minimum_nights                           -0.073      0.022     -3.312      0.001
+maximum_nights                            0.043      0.021      2.027      0.043
+availability_30                           0.089      0.023      3.836      0.000
+number_of_reviews_ltm                    -0.235      0.024     -9.865      0.000
+review_scores_rating                      0.188      0.023      8.083      0.000
+instant_bookable                          0.054      0.023      2.415      0.016
+distance_to_airport_km                   -0.042      0.084     -0.502      0.616
+attractions_within_500m                   0.390      0.057      6.866      0.000
+distance_to_nearest_beach_km             -0.051      0.080     -0.635      0.526
+bus_stops_within_500m                    -0.039      0.023     -1.673      0.094
+distance_to_nearest_hospital_km           0.098      0.026      3.787      0.000
+max_distance_to_5_nearest_restaurants_km     -0.110      0.051     -2.170      0.030
+
+Multiscale Geographically Weighted Regression (MGWR) Results
+--------------------------------------------------------------------------------
+Coordinates type:                                                      Spherical
+Spatial kernel:                                                Adaptive bisquare
+Criterion for optimal bandwidth:                                            AICc
+Score of change (SOC) type:                                          Smoothing f
+Termination criterion for MGWR:                                          1.0e-05
+Number of iterations used:                                                   200
+
+MGWR bandwidths
+--------------------------------------------------------------------------------
+Variable                  Bandwidth      ENP_j   Adj t-val(95%)            DoD_j
+Intercept                    46.000     14.681            2.933            0.635
+host_experience_years         74.000     52.785            3.312            0.461
+host_is_superhost            89.000     45.412            3.269            0.482
+host_total_listings_count        711.000      4.606            2.550            0.793
+minimum_nights              308.000     11.660            2.860            0.667
+maximum_nights               43.000     33.902            3.185            0.522
+availability_30             843.000      4.235            2.521            0.804
+number_of_reviews_ltm        707.000      4.512            2.543            0.795
+review_scores_rating       1530.000      1.909            2.225            0.912
+instant_bookable           1055.000      3.471            2.450            0.831
+distance_to_airport_km         43.000     50.176            3.297            0.468
+attractions_within_500m         45.000     42.089            3.247            0.492
+distance_to_nearest_beach_km         55.000     23.444            3.076            0.572
+bus_stops_within_500m         89.000     18.102            2.998            0.607
+distance_to_nearest_hospital_km         75.000      9.720            2.802            0.691
+max_distance_to_5_nearest_restaurants_km        247.000      3.560            2.459            0.828
+
+Diagnostic Information
+--------------------------------------------------------------------------------
+Residual sum of squares:                                                1523.983
+Effective number of parameters (trace(S)):                               324.263
+Degree of freedom (n - trace(S)):                                       1322.737
+Sigma estimate:                                                            1.073
+Log-likelihood:                                                        -2273.065
+Degree of Dependency (DoD):                                                0.591
+AIC:                                                                    5196.655
+AICc:                                                                   5357.355
+BIC:                                                                    6955.257
+R2:                                                                        0.075
+Adj. R2:                                                                  -0.152
+
+Summary Statistics For MGWR Parameter Estimates
+--------------------------------------------------------------------------------
+Variable                        Mean        STD        Min     Median        Max
+--------------------      ---------- ---------- ---------- ---------- ----------
+Intercept                     74.362    147.484   -129.695      0.703    423.750
+host_experience_years         -0.016      0.306     -1.594     -0.018      1.550
+host_is_superhost              0.140      0.332     -1.044      0.111      2.099
+host_total_listings_count      0.139      0.097      0.053      0.063      0.425
+minimum_nights                -0.084      0.102     -0.280     -0.089      0.226
+maximum_nights              2863.503   5080.860  -3299.647      6.604  15096.438
+availability_30                0.047      0.076     -0.102      0.097      0.223
+number_of_reviews_ltm         -0.242      0.071     -0.472     -0.259     -0.024
+review_scores_rating           0.144      0.022      0.077      0.153      0.166
+instant_bookable              -0.047      0.068     -0.154     -0.050      0.040
+distance_to_airport_km         3.334     21.299    -55.856     -0.319     42.738
+attractions_within_500m       -4.165     11.013    -33.309      0.061     12.408
+distance_to_nearest_beach_km     -1.118      8.801    -47.148      0.494     10.711
+bus_stops_within_500m         -0.972      1.378     -4.280     -0.292      1.077
+distance_to_nearest_hospital_km      0.461      2.117     -5.027      0.740      4.280
+max_distance_to_5_nearest_restaurants_km     -1.635      1.257     -4.364     -0.958     -0.219
+================================================================================
+Acknowledgement:
+We acknowledge the support of the National Science Foundation under Award 1758786 
+from the Geography and Spatial Sciences Program to A. S. Fotheringham which 
+enabled this software to be written and made freely available.
+================================================================================
+
