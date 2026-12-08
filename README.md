@@ -10,7 +10,7 @@ The research analyses short-term rental pricing across Malta and Gozo using Airb
 
 ### `GWR_MGWR_models/`
 
-Contains the outputs from the spatial regression models for each of the six statistical districts:
+Contains the outputs from the different spatial regression models for each of the six statistical districts:
 
 - Gozo and Comino
 - Northern
@@ -19,7 +19,7 @@ Contains the outputs from the spatial regression models for each of the six stat
 - Southern Harbour
 - Western
 
-Each district contains the relevant GWR and MGWR outputs.
+Each district contains the relevant GWR, GWRL, MGWR and MGWRL outputs.
 
 The model files include results for specifications both with and without the neighbourhood-based lagged price variable:
 
@@ -29,7 +29,7 @@ The model files include results for specifications both with and without the nei
 - `GWRL_summary.txt`
 - MGWR equivalent result and summary files
 
-The CSV files contain listing-level model outputs, while the summary files contain the corresponding model statistics and diagnostic information.
+The CSV files contain listing-level model outputs, while the summary files (.txt) contain the corresponding model statistics and diagnostic information.
 
 ### `MGWRL equations/`
 
@@ -43,7 +43,7 @@ Each district includes:
 - the corresponding model output/coefficient data; and
 - a Jupyter Notebook that selects a listing and applies its explanatory-variable values and local MGWRL coefficients to calculate a predicted nightly price.
 
-This provides a worked implementation of how the fitted MGWRL model can be applied to an individual Airbnb listing.
+This demonstrates how the fitted MGWRL model can be applied to individual Airbnb listings, with each Jupyter notebook containing one or two worked examples using randomly selected listings.
 
 ### `PCA/`
 
@@ -52,7 +52,7 @@ Contains Jupyter Notebooks and datasets used during the Principal Component Anal
 The notebooks include:
 
 - `PCA_SubsetMalta.ipynb` – PCA assessment using a subset of the Malta data;
-- `PCA_Crete.ipynb` – an additional PCA assessment using a separate dataset.
+- `PCA_Crete.ipynb` – an additional PCA assessment using a separate dataset.This was mainly used as a test only. 
 
 The analysis includes PCA suitability and diagnostic procedures such as the Kaiser-Meyer-Olkin (KMO) measure and Bartlett's test of sphericity, together with examination of eigenvalues, explained variance, and component structure.
 
@@ -72,7 +72,7 @@ The collected POIs support the spatial feature-engineering stage of the disserta
 
 ### `Spatial_Data_and_POIs/`
 
-Contains the spatial and contextual datasets used to enrich the Airbnb listing data.
+Contains the spatial and supporting datasets used to enrich the Airbnb listing data.
 
 These include:
 
@@ -82,16 +82,15 @@ These include:
 - hospital locations;
 - restaurant locations;
 - tourist-attraction locations; and
-- `neighbour_price.csv`, containing the derived neighbourhood-based pricing information.
+- `neighbour_price.csv`, containing derived neighbourhood-based pricing information, linked to the Airbnb listing datasets using id_mgwr. 
 
 These datasets were used to derive spatial explanatory variables such as proximity to amenities, counts of nearby POIs, administrative location, and neighbourhood pricing characteristics.
 
 ### `correlations/`
 
-Contains the Jupyter Notebook used to examine correlations between the candidate explanatory variables and the target variable.
+Contains the Jupyter Notebook used to examine correlations between the candidate explanatory variables and the target variable - using a visual method heat maps. 
 
-`Correlation Heatmap.ipynb` performs the correlation analysis used during feature selection.
-
+`Correlation Heatmap.ipynb` performs correlation analysis between the selected explanatory variables and the target variable.
 The folder also contains the resulting correlation heatmaps for:
 
 - Gozo and Comino;
@@ -121,9 +120,7 @@ The aggregation process produces the listing-level information subsequently used
 
 #### `dataquality/`
 
-Contains Jupyter Notebook-based data-quality checks applied during the preparation of the Airbnb datasets.
-
-These checks were used to identify and address relevant data-quality issues before the data were incorporated into the final modelling datasets.
+Contains Jupyter notebooks documenting some of the exploratory data-quality checks performed during the preparation of the Airbnb datasets. Additional checks were conducted using SQL queries. 
 
 #### District datasets
 
